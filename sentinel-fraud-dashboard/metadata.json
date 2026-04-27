@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel Fraud Dashboard",
+  "description": "High-fidelity fraud detection MVP for JPMC. Features imbalanced data modeling, cost-optimization analysis, and executive trade-off mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
